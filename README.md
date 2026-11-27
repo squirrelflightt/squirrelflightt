@@ -3,19 +3,28 @@
 <p align="center">
 <img src="https://file.garden/aOWSpRjTKyHZp9BV/c59.gif">
 
-<p align="center">
+<table align="center"><caption>
+<tr><td align="center">
+ 
   <sub>$\color{#BDAC27}{Raphael}$</sub> 
   
 <img src="https://files.catbox.moe/wkhcad.gif">
-  <sub>$\color{#BDAC27}{.ㅤㅤhe/it}$</sub>
+  <sub>$\color{#c16936}{.he/it}$</sub>
   <p align="center">
 <a align="center">
-<img src="https://files.catbox.moe/evco5w.gif">  <sub>$\color{#BDAC27}{21ㅤㅤㅤ.ㅤㅤBritish}$</sub>
+<img src="https://files.catbox.moe/evco5w.gif">  <sub>$\color{#ba3232}{21.British}$</sub>
 
 
 <p align="center">
  <a href="https://disorderlyfashion.atabook.org/">atabook</a>
  <a href="https://github.com/disorderlyfashion">main account</a>
-
+</td>
+<td align="right">
+ <img width="500" src="https://github.com/squirrelflightt/squirrelflightt/blob/main/assets/GTFHJSGDSKJ.png">
+</td>
+</tr>
+</table>
 <p align="center">
- <img src="https://github.com/squirrelflightt/squirrelflightt/blob/main/assets/gay.png" width="30%">
+<img src="https://i.postimg.cc/d0Bjpb0d/Tumblr-l-145396326765993.gif"><img src="https://i.postimg.cc/3xZ5VsTR/IMG-2147.gif"><img src="https://i.postimg.cc/yNPytMNc/Tumblr-l-145395711310056.gif">
+<p align="center">
+ <img src="https://github.com/squirrelflightt/squirrelflightt/blob/main/assets/gay.png" width="40%">
