@@ -18,6 +18,8 @@
 <p align="center">
  <a href="https://disorderlyfashion.atabook.org/">atabook</a>
  <a href="https://github.com/disorderlyfashion">main account</a>
+ <a href="https://colormytree.me/2026/01M8PT1ZWB66XVWHAR47AAFZF6">sign tree</a>
+ <a href="https://bingobaker.com/#6b11939e689faddd">hellaverse bingo</a>
 </td>
 <td align="right">
  <img width="500" src="https://github.com/squirrelflightt/squirrelflightt/blob/main/assets/GTFHJSGDSKJ.png">
